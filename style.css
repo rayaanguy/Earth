@@ -1,7 +1,9 @@
 body{
     background-color: #2c4c9c;
-    transition: all;
-}
+   animation: transitionIn 5s;
+  }
+
+
 h1{
     font-size: 45;
     font-family:"IM Fell English SC";
@@ -14,6 +16,7 @@ footer{
 img{
     height: 25%;
     width: auto;
+    float: right;
 }
 .a{
    display:flex;
@@ -42,4 +45,14 @@ img{
 }
 ol{
     font-family: "IM Fell English SC",sans-serif;
+}
+@keyframes transitionIn {
+      from{
+        opacity: 0;
+        transform: rotateX(-10deg);
+      }
+      to{
+         opacity: 1;
+        transform: rotateX(0);
+      }
 }
