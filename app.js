@@ -17,5 +17,7 @@ function updateAndSaveTime(){
 
     document.getElementById('total-timer').textContent = formatTime(totalSeconds);
 
-    localStorage.setItem(S)
+    localStorage.setItem(STORAGE_KEY , totalSecond);
+    updateAndSaveTime();
+    setInterval(updateAndSaveTime,1000);
 }
