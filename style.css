@@ -16,7 +16,7 @@ footer{
 img{
     height: 25%;
     width: auto;
-    float: right;
+    border-radius : 60px ;
 }
 .a{
    display:flex;
@@ -55,4 +55,16 @@ ol{
          opacity: 1;
         transform: rotateX(0);
       }
+}
+#total-timer{
+    float:right;
+    background-color: aliceblue;
+    border-radius: 80px;
+    margin:10px 10px;
+    padding: 10px 10px ;
+
+
+}
+.img{
+    float:right;
 }
