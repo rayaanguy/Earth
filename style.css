@@ -71,9 +71,9 @@ ol{
     float:right;
 }
 h2{
-  font-family: "Dynapuff";
+  font-family: "Dynapuff","IM Fell English";
 }
 .write{
   display:flex;
-  justify-self:space-between;
+  justify-content:space-between; 
 }
