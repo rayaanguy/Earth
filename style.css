@@ -6,7 +6,7 @@ body{
 
 h1{
     font-size: 45;
-    font-family:"IM Fell English SC";
+    font-family:"Dynapuff";
     text-align: center;
 }
 footer{
@@ -29,6 +29,8 @@ img{
 }
 .a-button{
     text-decoration: none;
+  transform:translate(50px);
+
 }
 .a-button:hover{
     text-decoration: none;
@@ -44,7 +46,7 @@ img{
     color: azure;
 }
 ol{
-    font-family: "IM Fell English SC",sans-serif;
+    font-family: "Dynapuff",sans-serif;
 }
 @keyframes transitionIn {
       from{
@@ -59,7 +61,7 @@ ol{
 #total-timer{
     float:right;
     background-color: aliceblue;
-    border-radius: 80px;
+    border-radius: 10px;
     margin:10px 10px;
     padding: 10px 10px ;
 
@@ -67,4 +69,11 @@ ol{
 }
 .img{
     float:right;
+}
+h2{
+  font-family: "Dynapuff";
+}
+.write{
+  display:flex;
+  justify-self:space-between;
 }
