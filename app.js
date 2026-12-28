@@ -34,3 +34,9 @@ boxes[currentIndex].classList.remove("active");
 currentIndex = (currentIndex + 1) % boxes.length;
 boxes[currentIndex].classList.add("active")
 })
+
+function grade() {
+      let score = 0;
+      document.querySelectorAll('input:checked').forEach(ans => score += Number(ans.value));
+      document.getElementById('result').innerText = "Score: " + score + " / 3";
+    }
