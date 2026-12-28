@@ -31,6 +31,6 @@ let currentIndex = 0;
 
 btn.addEventListener("click" , () => {
 boxes[currentIndex].classList.remove("active");
-currentindex = (currentindex + 1) % boxes.length;
+currentIndex = (currentIndex + 1) % boxes.length;
 boxes[currentIndex].classList.add("active")
 })
