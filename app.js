@@ -24,3 +24,13 @@ function updateAndSaveTime() {
 
 updateAndSaveTime();
 setInterval(updateAndSaveTime, 1000);
+document.addEventListener("DOMContentLoaded", () => {})
+const boxes = document.getElementById("write").children ;
+const btn = document.getElementById("cyclebtn");
+let currentIndex = 0; 
+
+btn.addEventListener("click" , () => {
+boxes[currentIndex].classList.remove("active");
+currentindex = (currentindex + 1) % boxes.length;
+boxes[currentIndex].classList.add("active")
+})
