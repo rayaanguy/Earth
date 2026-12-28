@@ -74,7 +74,7 @@ h2{
   font-family: "Dynapuff","IM Fell English";
 }
 #write > div {display : none !important;
-   
+   text-align: center;
  }
  #write > div.active{
    display : block !important ;
