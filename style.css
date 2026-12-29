@@ -37,7 +37,7 @@ img{
 .a-button:hover{
     text-decoration: none;
 }
-.buttons,#cyclebtn {
+.buttons,#cyclebtn ,#p{
     border-style:none;
     background-color: #022c22;
     height: 60px;
@@ -113,7 +113,7 @@ h2{
   padding : 10px 10px;
   border-radius : 30px;
 }
-#funfact{
+#funfacts{
   background-color :#6F4E37;
   margin: 10px 10px;
   padding : 10px 10px;
