@@ -5,7 +5,7 @@ It is a site about Earth Funfacts  with quizzes and what hackclub done for earth
 with a  timeviewer and added transition with font 
 
 # Demo
-this project will hosted on (tbd)
+this project will hosted on (https://rayaanguy.github.io/Earth/)
 ## Languages used -
 Html ,css ,and js are used 
 ## Library
