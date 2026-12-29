@@ -35,7 +35,7 @@ img{
 .a-button:hover{
     text-decoration: none;
 }
-.buttons{
+.buttons,#cyclebtn {
     border-style:none;
     background-color: #022c22;
     height: 60px;
@@ -92,8 +92,22 @@ h2{
         transform: translateY(0);
       }
     }
-  #quiz{
-    height : 150px ;
-    width : 300px ;
-    text-align: center;
-  }
+.pic{
+  height: 200px;
+  width: 200px;
+  float :right ;
+  margin : 0px 0px;
+
+}
+#thehc{
+  background-color: #7D0A00;
+  margin: 10px 10px ;
+  padding: 10px 10px;
+  border-radius : 30px;
+}
+#quiz{
+  background-color :#088F8F;
+  margin: 10px 10px;
+  padding : 10px 10px;
+  border-radius : 30px;
+}
