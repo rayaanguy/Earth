@@ -1,6 +1,7 @@
 body{
     background-color: #2c4c9c;
-   animation: transitionIn 2s;
+   animation: transitionIn 2
+   1s;
   }
 
 
@@ -8,6 +9,7 @@ h1{
     font-size: 45;
     font-family:"Dynapuff";
     text-align: center;
+  
 }
 footer{
     text-align: center ;
